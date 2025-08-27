@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/yoyo/static/css/main.8a2f8cec.css",
+    "main.js": "/yoyo/static/js/main.c17215ce.js",
+    "static/js/453.33a11a2a.chunk.js": "/yoyo/static/js/453.33a11a2a.chunk.js",
+    "index.html": "/yoyo/index.html",
+    "main.8a2f8cec.css.map": "/yoyo/static/css/main.8a2f8cec.css.map",
+    "main.c17215ce.js.map": "/yoyo/static/js/main.c17215ce.js.map",
+    "453.33a11a2a.chunk.js.map": "/yoyo/static/js/453.33a11a2a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8a2f8cec.css",
+    "static/js/main.c17215ce.js"
+  ]
+}
